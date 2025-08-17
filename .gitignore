@@ -1,0 +1,38 @@
+# Python / venv
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Demos y datos pesados
+*.dem
+
+# Resultados y datos generados
+*.parquet
+*.csv
+*.pkl
+*.npz
+*.npy
+*.pt
+*.onnx
+*.ckpt
+
+# Imágenes generadas
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Mantener assets de mapas
+!maps/
+!maps/*.png
+!maps/map-data.json
+
+# Streamlit / cachés
+.streamlit/
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
